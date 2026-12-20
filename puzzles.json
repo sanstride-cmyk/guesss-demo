@@ -1,0 +1,1134 @@
+{
+ "movies": [
+  {
+   "e": "🦁👑",
+   "a": [
+    "The Lion King"
+   ]
+  },
+  {
+   "e": "🧙‍♂️💍🌋",
+   "a": [
+    "The Lord of the Rings",
+    "Lord of the Rings"
+   ]
+  },
+  {
+   "e": "🚢🧊💔",
+   "a": [
+    "Titanic"
+   ]
+  },
+  {
+   "e": "🦈🏖️😱",
+   "a": [
+    "Jaws"
+   ]
+  },
+  {
+   "e": "🐠🔍🌊",
+   "a": [
+    "Finding Nemo"
+   ]
+  },
+  {
+   "e": "👸❄️⛄",
+   "a": [
+    "Frozen"
+   ]
+  },
+  {
+   "e": "🦖🏝️🧬",
+   "a": [
+    "Jurassic Park"
+   ]
+  },
+  {
+   "e": "🤖🌱❤️",
+   "a": [
+    "WALL-E",
+    "Wall E"
+   ]
+  },
+  {
+   "e": "⚡🧙‍♂️🏰",
+   "a": [
+    "Harry Potter"
+   ]
+  },
+  {
+   "e": "🍫🏭🎫",
+   "a": [
+    "Charlie and the Chocolate Factory",
+    "Willy Wonka"
+   ]
+  },
+  {
+   "e": "🏴‍☠️🦜🌊",
+   "a": [
+    "Pirates of the Caribbean"
+   ]
+  },
+  {
+   "e": "🦇🃏🌃",
+   "a": [
+    "The Dark Knight",
+    "Batman"
+   ]
+  },
+  {
+   "e": "👻🚫📞",
+   "a": [
+    "Ghostbusters"
+   ]
+  },
+  {
+   "e": "🕷️🕸️🏙️",
+   "a": [
+    "Spider-Man",
+    "Spiderman"
+   ]
+  },
+  {
+   "e": "🐼🥋🍜",
+   "a": [
+    "Kung Fu Panda"
+   ]
+  },
+  {
+   "e": "🚗⚡🏁",
+   "a": [
+    "Cars"
+   ]
+  },
+  {
+   "e": "🧸🤠🚀",
+   "a": [
+    "Toy Story"
+   ]
+  },
+  {
+   "e": "🏝️🏐🥥",
+   "a": [
+    "Cast Away"
+   ]
+  },
+  {
+   "e": "🐀👨‍🍳🇫🇷",
+   "a": [
+    "Ratatouille"
+   ]
+  },
+  {
+   "e": "🎈🏠👴",
+   "a": [
+    "Up"
+   ]
+  },
+  {
+   "e": "🧅👹🐴",
+   "a": [
+    "Shrek"
+   ]
+  },
+  {
+   "e": "🔵🌿🐉",
+   "a": [
+    "Avatar"
+   ]
+  },
+  {
+   "e": "⭐⚔️🚀",
+   "a": [
+    "Star Wars"
+   ]
+  },
+  {
+   "e": "💊🕶️💻",
+   "a": [
+    "The Matrix",
+    "Matrix"
+   ]
+  },
+  {
+   "e": "💭🌀🏙️",
+   "a": [
+    "Inception"
+   ]
+  },
+  {
+   "e": "🦸‍♂️🛡️🔨",
+   "a": [
+    "Avengers",
+    "The Avengers"
+   ]
+  },
+  {
+   "e": "🌊🐓🌺",
+   "a": [
+    "Moana"
+   ]
+  },
+  {
+   "e": "💀🎸🌼",
+   "a": [
+    "Coco"
+   ]
+  },
+  {
+   "e": "🧠😀😢",
+   "a": [
+    "Inside Out"
+   ]
+  },
+  {
+   "e": "🐰🦊🏙️",
+   "a": [
+    "Zootopia",
+    "Zootropolis"
+   ]
+  },
+  {
+   "e": "🧞🪔🐒",
+   "a": [
+    "Aladdin"
+   ]
+  },
+  {
+   "e": "🌹🏰👹",
+   "a": [
+    "Beauty and the Beast"
+   ]
+  },
+  {
+   "e": "👠🎃🕛",
+   "a": [
+    "Cinderella"
+   ]
+  },
+  {
+   "e": "🍎👸🧙",
+   "a": [
+    "Snow White"
+   ]
+  },
+  {
+   "e": "🐻🐍🌴",
+   "a": [
+    "The Jungle Book",
+    "Jungle Book"
+   ]
+  },
+  {
+   "e": "🦒🦓🐧🏝️",
+   "a": [
+    "Madagascar"
+   ]
+  },
+  {
+   "e": "🧊🦣🐿️",
+   "a": [
+    "Ice Age"
+   ]
+  },
+  {
+   "e": "🏠👦🎄",
+   "a": [
+    "Home Alone"
+   ]
+  },
+  {
+   "e": "🚗⏰🔙",
+   "a": [
+    "Back to the Future"
+   ]
+  },
+  {
+   "e": "👽🚲🌕",
+   "a": [
+    "E.T.",
+    "ET"
+   ]
+  },
+  {
+   "e": "🏃🍫🦐",
+   "a": [
+    "Forrest Gump"
+   ]
+  },
+  {
+   "e": "⚔️🏛️🦁",
+   "a": [
+    "Gladiator"
+   ]
+  },
+  {
+   "e": "👴🌹🔫",
+   "a": [
+    "The Godfather",
+    "Godfather"
+   ]
+  },
+  {
+   "e": "🃏🪜😂",
+   "a": [
+    "Joker"
+   ]
+  },
+  {
+   "e": "🐆🖤👑",
+   "a": [
+    "Black Panther"
+   ]
+  },
+  {
+   "e": "🦑🎮🔴",
+   "a": [
+    "Squid Game"
+   ]
+  },
+  {
+   "e": "🔦🙃👾",
+   "a": [
+    "Stranger Things"
+   ]
+  },
+  {
+   "e": "🎭💰🏦",
+   "a": [
+    "Money Heist",
+    "La Casa de Papel"
+   ]
+  },
+  {
+   "e": "🐉👑🗡️",
+   "a": [
+    "Game of Thrones"
+   ]
+  },
+  {
+   "e": "🛋️☕👫",
+   "a": [
+    "Friends"
+   ]
+  },
+  {
+   "e": "🕵️💣🔥",
+   "a": [
+    "Mission Impossible",
+    "Mission: Impossible"
+   ]
+  },
+  {
+   "e": "🍸🔫7️⃣",
+   "a": [
+    "James Bond",
+    "007"
+   ]
+  },
+  {
+   "e": "🏎️💨👨‍👩‍👧",
+   "a": [
+    "Fast and Furious",
+    "The Fast and the Furious",
+    "Fast & Furious"
+   ]
+  },
+  {
+   "e": "🌸⚔️🐉",
+   "a": [
+    "Mulan"
+   ]
+  },
+  {
+   "e": "💇‍♀️🗼🏮",
+   "a": [
+    "Tangled"
+   ]
+  },
+  {
+   "e": "🍌👁️💛",
+   "a": [
+    "Despicable Me",
+    "Minions"
+   ]
+  },
+  {
+   "e": "👧🐷🛁",
+   "a": [
+    "Spirited Away"
+   ]
+  },
+  {
+   "e": "🌳🚌🐱",
+   "a": [
+    "My Neighbour Totoro",
+    "My Neighbor Totoro",
+    "Totoro"
+   ]
+  },
+  {
+   "e": "☄️🔄👫",
+   "a": [
+    "Your Name",
+    "Kimi no Na wa"
+   ]
+  },
+  {
+   "e": "🚀🕳️⏳",
+   "a": [
+    "Interstellar"
+   ]
+  },
+  {
+   "e": "🥊🥩🏃",
+   "a": [
+    "Rocky"
+   ]
+  },
+  {
+   "e": "✈️🕶️🏍️",
+   "a": [
+    "Top Gun"
+   ]
+  },
+  {
+   "e": "🎲🌴🦏",
+   "a": [
+    "Jumanji"
+   ]
+  },
+  {
+   "e": "👧🐇🎩",
+   "a": [
+    "Alice in Wonderland"
+   ]
+  },
+  {
+   "e": "🧚‍♂️🏴‍☠️🏝️",
+   "a": [
+    "Peter Pan"
+   ]
+  },
+  {
+   "e": "🪵🤥🧚",
+   "a": [
+    "Pinocchio"
+   ]
+  },
+  {
+   "e": "🐘👂🎪",
+   "a": [
+    "Dumbo"
+   ]
+  },
+  {
+   "e": "🧜‍♀️🐠🦀",
+   "a": [
+    "The Little Mermaid",
+    "Little Mermaid"
+   ]
+  },
+  {
+   "e": "👰🎶🏝️",
+   "a": [
+    "Mamma Mia",
+    "Mamma Mia!"
+   ]
+  }
+ ],
+ "countries": [
+  {
+   "a": [
+    "Japan"
+   ],
+   "c": [
+    "An island nation in East Asia",
+    "Famous for sushi, anime and bullet trains",
+    "Its flag is a red circle on white",
+    "The capital is Tokyo"
+   ]
+  },
+  {
+   "a": [
+    "Brazil"
+   ],
+   "c": [
+    "The largest country in South America",
+    "Hosts a huge carnival every year",
+    "Speaks Portuguese",
+    "The Amazon rainforest is mostly here"
+   ]
+  },
+  {
+   "a": [
+    "Egypt"
+   ],
+   "c": [
+    "Home to one of the longest rivers on Earth",
+    "Ancient pharaohs ruled here",
+    "Has the Great Pyramid of Giza",
+    "The capital is Cairo"
+   ]
+  },
+  {
+   "a": [
+    "Australia"
+   ],
+   "c": [
+    "Both a country and a continent",
+    "Home to kangaroos and koalas",
+    "Has the Great Barrier Reef",
+    "The capital is Canberra"
+   ]
+  },
+  {
+   "a": [
+    "Italy"
+   ],
+   "c": [
+    "Shaped like a boot",
+    "Pizza and pasta come from here",
+    "Has the Colosseum",
+    "The capital is Rome"
+   ]
+  },
+  {
+   "a": [
+    "India"
+   ],
+   "c": [
+    "The most populated country in the world",
+    "Cricket is hugely popular",
+    "Home to the Taj Mahal",
+    "The capital is New Delhi"
+   ]
+  },
+  {
+   "a": [
+    "Canada"
+   ],
+   "c": [
+    "The second-largest country by area",
+    "Famous for maple syrup",
+    "Its flag has a red leaf",
+    "The capital is Ottawa"
+   ]
+  },
+  {
+   "a": [
+    "Mexico"
+   ],
+   "c": [
+    "Birthplace of tacos and chocolate",
+    "Has ancient Maya and Aztec ruins",
+    "Celebrates the Day of the Dead",
+    "The capital is Mexico City"
+   ]
+  },
+  {
+   "a": [
+    "France"
+   ],
+   "c": [
+    "Famous for fashion and cheese",
+    "Hosts the Tour de France",
+    "Has the Louvre museum",
+    "The capital is Paris"
+   ]
+  },
+  {
+   "a": [
+    "Kenya"
+   ],
+   "c": [
+    "Famous for safaris and the Great Migration",
+    "Long-distance runners come from here",
+    "Mount Kenya is in this country",
+    "The capital is Nairobi"
+   ]
+  },
+  {
+   "a": [
+    "Norway"
+   ],
+   "c": [
+    "Known for deep coastal fjords",
+    "The northern lights are visible here",
+    "Gives out the Nobel Peace Prize",
+    "The capital is Oslo"
+   ]
+  },
+  {
+   "a": [
+    "Peru"
+   ],
+   "c": [
+    "Home to the Andes mountains",
+    "Llamas and alpacas live here",
+    "Has the Inca site Machu Picchu",
+    "The capital is Lima"
+   ]
+  },
+  {
+   "a": [
+    "United States",
+    "USA",
+    "United States of America",
+    "US",
+    "America"
+   ],
+   "c": [
+    "Has 50 states",
+    "Home to the Grand Canyon and Yellowstone",
+    "The Statue of Liberty stands in New York Harbor",
+    "The capital is Washington, D.C."
+   ]
+  },
+  {
+   "a": [
+    "United Kingdom",
+    "UK",
+    "Britain",
+    "Great Britain"
+   ],
+   "c": [
+    "An island nation made up of four countries",
+    "Home to Stonehenge and Big Ben",
+    "Famous for tea, football and the royal family",
+    "The capital is London"
+   ]
+  },
+  {
+   "a": [
+    "China"
+   ],
+   "c": [
+    "The second most populated country in the world",
+    "Home to the Great Wall",
+    "Home of giant pandas",
+    "The capital is Beijing"
+   ]
+  },
+  {
+   "a": [
+    "Germany"
+   ],
+   "c": [
+    "Famous for the Oktoberfest",
+    "Known for cars like BMW and Mercedes",
+    "The Berlin Wall once divided its capital",
+    "The capital is Berlin"
+   ]
+  },
+  {
+   "a": [
+    "Spain"
+   ],
+   "c": [
+    "Famous for flamenco and bullfighting",
+    "Home to the Sagrada Familia in Barcelona",
+    "Hosts the La Tomatina tomato festival",
+    "The capital is Madrid"
+   ]
+  },
+  {
+   "a": [
+    "Russia"
+   ],
+   "c": [
+    "The largest country in the world by area",
+    "Has the Trans-Siberian Railway",
+    "Famous for the Kremlin and Red Square",
+    "The capital is Moscow"
+   ]
+  },
+  {
+   "a": [
+    "South Africa"
+   ],
+   "c": [
+    "Has three capital cities",
+    "Nelson Mandela was its president",
+    "Famous for safaris at Kruger National Park",
+    "Cape Town and Table Mountain are here"
+   ]
+  },
+  {
+   "a": [
+    "Argentina"
+   ],
+   "c": [
+    "Famous for tango and steak",
+    "Home to Patagonia and the Andes",
+    "Lionel Messi's home country",
+    "The capital is Buenos Aires"
+   ]
+  },
+  {
+   "a": [
+    "Greece"
+   ],
+   "c": [
+    "Birthplace of the Olympic Games",
+    "Home to the Parthenon",
+    "Famous for islands like Santorini",
+    "The capital is Athens"
+   ]
+  },
+  {
+   "a": [
+    "Turkey",
+    "Turkiye"
+   ],
+   "c": [
+    "Spans two continents, Europe and Asia",
+    "Famous for hot air balloons in Cappadocia",
+    "Home to the Hagia Sophia in Istanbul",
+    "The capital is Ankara"
+   ]
+  },
+  {
+   "a": [
+    "Thailand"
+   ],
+   "c": [
+    "Never colonised by a European country",
+    "Famous for Pad Thai and elephants",
+    "Has beaches like Phuket",
+    "The capital is Bangkok"
+   ]
+  },
+  {
+   "a": [
+    "South Korea",
+    "Korea"
+   ],
+   "c": [
+    "Home of K-pop and Korean dramas",
+    "Famous for kimchi",
+    "Samsung and Hyundai are from here",
+    "The capital is Seoul"
+   ]
+  },
+  {
+   "a": [
+    "Indonesia"
+   ],
+   "c": [
+    "The largest island country in the world",
+    "Has more than 17,000 islands",
+    "Komodo dragons live here",
+    "Bali is a famous island here"
+   ]
+  },
+  {
+   "a": [
+    "Saudi Arabia"
+   ],
+   "c": [
+    "The largest country in the Middle East",
+    "Has huge deserts and large oil reserves",
+    "Home to the holy cities Mecca and Medina",
+    "The capital is Riyadh"
+   ]
+  },
+  {
+   "a": [
+    "Nigeria"
+   ],
+   "c": [
+    "The most populated country in Africa",
+    "Known for Nollywood films",
+    "Lagos is its largest city",
+    "The capital is Abuja"
+   ]
+  },
+  {
+   "a": [
+    "Morocco"
+   ],
+   "c": [
+    "Home to the Atlas Mountains and part of the Sahara",
+    "Famous for markets called souks",
+    "Marrakech and Casablanca are cities here",
+    "The capital is Rabat"
+   ]
+  },
+  {
+   "a": [
+    "Netherlands",
+    "Holland",
+    "The Netherlands"
+   ],
+   "c": [
+    "Much of the land is below sea level",
+    "Famous for tulips and windmills",
+    "Cycling is hugely popular here",
+    "The capital is Amsterdam"
+   ]
+  },
+  {
+   "a": [
+    "Sweden"
+   ],
+   "c": [
+    "Home to IKEA and the band ABBA",
+    "The Nobel Prizes are awarded here",
+    "A kingdom in Scandinavia",
+    "The capital is Stockholm"
+   ]
+  },
+  {
+   "a": [
+    "Switzerland"
+   ],
+   "c": [
+    "Famous for chocolate and watches",
+    "Home to the Alps and the Matterhorn",
+    "Stays neutral in wars",
+    "The capital is Bern"
+   ]
+  },
+  {
+   "a": [
+    "Ireland"
+   ],
+   "c": [
+    "Called the Emerald Isle",
+    "Famous for St Patrick's Day",
+    "Guinness beer comes from here",
+    "The capital is Dublin"
+   ]
+  },
+  {
+   "a": [
+    "Portugal"
+   ],
+   "c": [
+    "Explorers like Vasco da Gama sailed from here",
+    "Famous for custard tarts called pastel de nata",
+    "Cristiano Ronaldo was born here",
+    "The capital is Lisbon"
+   ]
+  },
+  {
+   "a": [
+    "New Zealand"
+   ],
+   "c": [
+    "Home of the Maori people",
+    "Where The Lord of the Rings was filmed",
+    "Has more sheep than people",
+    "The capital is Wellington"
+   ]
+  },
+  {
+   "a": [
+    "Vietnam"
+   ],
+   "c": [
+    "Has a long S-shaped coastline",
+    "Famous for Ha Long Bay",
+    "Pho noodle soup comes from here",
+    "The capital is Hanoi"
+   ]
+  },
+  {
+   "a": [
+    "Philippines"
+   ],
+   "c": [
+    "Has more than 7,000 islands",
+    "Famous for the Chocolate Hills",
+    "Was a Spanish colony for over 300 years",
+    "The capital is Manila"
+   ]
+  },
+  {
+   "a": [
+    "Pakistan"
+   ],
+   "c": [
+    "Home to K2, the second highest mountain",
+    "The Indus river flows through it",
+    "Cricket is hugely popular",
+    "The capital is Islamabad"
+   ]
+  },
+  {
+   "a": [
+    "Bangladesh"
+   ],
+   "c": [
+    "A huge river delta country",
+    "Bengal tigers live in its Sundarbans forest",
+    "Became independent in 1971",
+    "The capital is Dhaka"
+   ]
+  },
+  {
+   "a": [
+    "Sri Lanka"
+   ],
+   "c": [
+    "Called the Pearl of the Indian Ocean",
+    "Famous for Ceylon tea",
+    "Has the Sigiriya rock fortress",
+    "Colombo is its largest city"
+   ]
+  },
+  {
+   "a": [
+    "Nepal"
+   ],
+   "c": [
+    "Birthplace of the Buddha at Lumbini",
+    "Its flag is not rectangular",
+    "Home to Mount Everest",
+    "The capital is Kathmandu"
+   ]
+  },
+  {
+   "a": [
+    "Iceland"
+   ],
+   "c": [
+    "Called the land of fire and ice",
+    "Has volcanoes and geysers",
+    "The northern lights are visible here",
+    "The capital is Reykjavik"
+   ]
+  },
+  {
+   "a": [
+    "Cuba"
+   ],
+   "c": [
+    "Famous for old classic American cars",
+    "Known for cigars and salsa music",
+    "An island in the Caribbean",
+    "The capital is Havana"
+   ]
+  },
+  {
+   "a": [
+    "Chile"
+   ],
+   "c": [
+    "A very long, thin country along the Andes",
+    "Home to the Atacama Desert",
+    "Easter Island belongs to it",
+    "The capital is Santiago"
+   ]
+  },
+  {
+   "a": [
+    "Colombia"
+   ],
+   "c": [
+    "Famous for coffee and emeralds",
+    "Home country of the singer Shakira",
+    "Has coasts on the Pacific Ocean and the Caribbean Sea",
+    "The capital is Bogota"
+   ]
+  },
+  {
+   "a": [
+    "Jamaica"
+   ],
+   "c": [
+    "Birthplace of reggae music",
+    "Home of Bob Marley",
+    "Usain Bolt is from here",
+    "The capital is Kingston"
+   ]
+  },
+  {
+   "a": [
+    "Ethiopia"
+   ],
+   "c": [
+    "Coffee was first discovered here",
+    "Uses its own calendar with 13 months",
+    "Has rock-hewn churches in Lalibela",
+    "The capital is Addis Ababa"
+   ]
+  },
+  {
+   "a": [
+    "Ghana"
+   ],
+   "c": [
+    "The first sub-Saharan African country to become independent",
+    "Famous for cocoa and gold",
+    "Kofi Annan was from here",
+    "The capital is Accra"
+   ]
+  },
+  {
+   "a": [
+    "United Arab Emirates",
+    "UAE",
+    "Emirates"
+   ],
+   "c": [
+    "A federation of seven emirates",
+    "Home to the Burj Khalifa",
+    "Dubai is its most famous city",
+    "The capital is Abu Dhabi"
+   ]
+  }
+ ],
+ "start": "2026-12-20",
+ "starter": [
+  {
+   "q": "What has keys but cannot open locks?",
+   "a": [
+    "piano"
+   ],
+   "h": "Music"
+  },
+  {
+   "q": "Which planet is called the Red Planet?",
+   "a": [
+    "mars"
+   ],
+   "h": "Fourth from the sun"
+  },
+  {
+   "q": "I am tall when young and short when old. What am I?",
+   "a": [
+    "candle"
+   ],
+   "h": "Think birthday"
+  },
+  {
+   "q": "What gets wetter the more it dries?",
+   "a": [
+    "towel"
+   ],
+   "h": "Bathroom"
+  },
+  {
+   "q": "What is the capital city of Japan?",
+   "a": [
+    "tokyo"
+   ],
+   "h": "Starts with T"
+  },
+  {
+   "q": "Which animal is the tallest in the world?",
+   "a": [
+    "giraffe"
+   ],
+   "h": "Long neck"
+  },
+  {
+   "q": "How many days does February have in a leap year?",
+   "a": [
+    "29",
+    "twenty nine"
+   ],
+   "h": ""
+  },
+  {
+   "q": "What do bees make?",
+   "a": [
+    "honey"
+   ],
+   "h": "Sweet"
+  },
+  {
+   "q": "Which ocean is the largest?",
+   "a": [
+    "pacific",
+    "pacific ocean"
+   ],
+   "h": "Starts with P"
+  },
+  {
+   "q": "How many continents are there?",
+   "a": [
+    "7",
+    "seven"
+   ],
+   "h": ""
+  },
+  {
+   "q": "Which gas do plants take in from the air?",
+   "a": [
+    "carbon dioxide",
+    "co2"
+   ],
+   "h": ""
+  },
+  {
+   "q": "What is the hardest natural substance?",
+   "a": [
+    "diamond"
+   ],
+   "h": "A gem"
+  },
+  {
+   "q": "In which country is the Eiffel Tower?",
+   "a": [
+    "france"
+   ],
+   "h": ""
+  },
+  {
+   "q": "What is the fastest land animal?",
+   "a": [
+    "cheetah"
+   ],
+   "h": "Spotted cat"
+  },
+  {
+   "q": "Which is the biggest planet in our solar system?",
+   "a": [
+    "jupiter"
+   ],
+   "h": ""
+  },
+  {
+   "q": "How many colours are in a rainbow?",
+   "a": [
+    "7",
+    "seven"
+   ],
+   "h": ""
+  },
+  {
+   "q": "What do you call frozen water?",
+   "a": [
+    "ice"
+   ],
+   "h": ""
+  },
+  {
+   "q": "Which is the longest river in Africa?",
+   "a": [
+    "nile",
+    "the nile"
+   ],
+   "h": "Egypt"
+  },
+  {
+   "q": "What is the currency of the USA?",
+   "a": [
+    "dollar",
+    "us dollar",
+    "dollars"
+   ],
+   "h": ""
+  },
+  {
+   "q": "Which animal is called the king of the jungle?",
+   "a": [
+    "lion"
+   ],
+   "h": ""
+  }
+ ]
+}

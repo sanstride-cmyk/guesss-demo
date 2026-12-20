@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guess Together: make a question, solve three from players worldwide</title>
+<meta name="description" content="A free guessing game made by players. Create an emoji movie, mystery country or higher or lower question, then solve three from people around the world.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f6f3ff;--ink:#1b1340;--violet:#5b3df5;--lemon:#ffe14d;--mint:#2fd6a0;--pink:#ff5d8f;--card:#fff;--line:#1b1340}
+@media (prefers-color-scheme:dark){:root{--paper:#15102e;--ink:#f3efff;--card:#221a4a;--line:#f3efff;--violet:#8c76ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:500 17px/1.5 "Bricolage Grotesque",system-ui,Arial,sans-serif}
+.wrap{max-width:560px;margin:0 auto;padding:16px}
+h1{font-size:30px;line-height:1.05;margin:0;font-weight:800;letter-spacing:-.5px}
+h2{font-size:20px;margin:14px 0 8px}
+.sub{margin:4px 0 14px;opacity:.8}
+.panel{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:20px;box-shadow:5px 5px 0 var(--line)}
+.steps{display:flex;gap:6px;margin:0 0 14px}
+.steps span{flex:1;text-align:center;padding:4px;border:2px solid var(--line);border-radius:10px;font-size:14px;font-weight:700;opacity:.45}
+.steps .done{background:var(--mint);color:#1b1340;opacity:1}
+.steps .act{background:var(--lemon);color:#1b1340;opacity:1}
+.badge{display:inline-block;background:var(--violet);color:#fff;border-radius:999px;padding:3px 12px;font-weight:700}
+.types{display:grid;gap:10px}
+.type{font:inherit;text-align:left;background:var(--paper);color:var(--ink);border:2px solid var(--line);border-radius:14px;padding:12px 14px;cursor:pointer;display:grid;grid-template-columns:44px 1fr;column-gap:10px}
+.type:hover{background:var(--lemon);color:#1b1340}
+.type .ico{grid-row:span 3;font-size:34px;align-self:center}
+.type small{opacity:.85}.type em{font-style:normal;font-size:14px;opacity:.75}
+.big{font-size:56px;line-height:1.15;text-align:center;margin:4px 0 12px;word-break:break-word}
+.mask{font-size:26px;letter-spacing:3px;text-align:center;font-weight:800;margin:6px 0 10px;word-break:break-word}
+.clue{margin:6px 0;padding:8px 12px;border-radius:12px;background:var(--paper);border:2px solid var(--line)}
+form{display:flex;gap:8px;margin-top:12px}
+.row{display:flex;gap:8px}
+input{flex:1;min-width:0;font:inherit;padding:11px 12px;border:2px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink)}
+.btn{font:inherit;font-weight:700;background:var(--violet);color:#fff;border:2px solid var(--line);border-radius:12px;padding:11px 16px;cursor:pointer}
+.btn.alt{background:var(--mint);color:#1b1340}
+.wrong{margin:8px 0 0;color:var(--pink);font-weight:700}
+.msg{margin:0 0 8px;min-height:1.2em}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.pair .btn{padding:22px 8px;font-size:18px;background:var(--card);color:var(--ink)}
+.pair .btn:hover{background:var(--lemon);color:#1b1340}
+.result{text-align:center}
+.ad{margin:16px 0;min-height:90px;display:flex;align-items:center;justify-content:center;border:2px dashed var(--line);border-radius:12px;font-size:13px;opacity:.55}
+footer{font-size:13px;opacity:.7;text-align:center;margin:18px 0 8px}
+footer a,.panel a{color:inherit}
+:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Guess Together 🌍</h1>
+<p class="sub">Players make the questions. Create one, then solve three from people around the world.</p>
+
+<!-- AD SLOT 1: paste your AdSense ad unit code here after approval -->
+<div class="ad">Ad space</div>
+
+<main class="panel" id="panel" aria-live="polite"></main>
+
+<!-- AD SLOT 2: paste your AdSense ad unit code here after approval -->
+<div class="ad">Ad space</div>
+
+<footer>Questions are made by players. Use Report if something looks wrong.<br>
+<a href="/privacy.html">Privacy Policy</a> · <a href="/about.html">About</a> · <a href="/contact.html">Contact</a></footer>
+</div>
+
+<script>
+const CFG={"emojiName": "Emoji Movie", "emojiHow": "Show a movie or TV show with emojis. Players guess its name.", "emojiEx": "Example: 🦁👑 = The Lion King", "emojiPh": "🦁👑", "emojiAns": "the movie or show name", "countryIco": "🌍", "countryName": "Mystery Country", "countryHow": "Write 4 clues, from hard to easy, about a country, city or place.", "countryEx": "Example: Clue 1 \"Spans two continents\" … Clue 4 \"The capital is Ankara\" = Turkey", "countryAns": "a country, city or place", "hlHow": "Pick two things with numbers. Players guess which number is higher.", "hlEx": "Example: Which is taller? Eiffel Tower 330 m or Statue of Liberty 93 m", "hlPh": "Which is taller? (metres)", "hlStarterQ": "Which country has more people? (millions, approx.)"};
+const POP=[["India", 1428], ["China", 1412], ["United States", 335], ["Indonesia", 277], ["Pakistan", 240], ["Nigeria", 224], ["Brazil", 216], ["Bangladesh", 173], ["Russia", 144], ["Ethiopia", 126], ["Mexico", 128], ["Japan", 124], ["Philippines", 117], ["Egypt", 112], ["Vietnam", 99], ["Iran", 89], ["Turkey", 85], ["Germany", 84], ["Thailand", 72], ["France", 68], ["United Kingdom", 67], ["South Africa", 60], ["Italy", 59], ["Kenya", 55], ["Colombia", 52], ["South Korea", 52], ["Spain", 48], ["Argentina", 46], ["Canada", 40], ["Morocco", 37], ["Saudi Arabia", 36], ["Peru", 34], ["Ghana", 34], ["Nepal", 30], ["Australia", 26], ["Sri Lanka", 22], ["Chile", 19.5], ["Netherlands", 17.6], ["Cuba", 11], ["Sweden", 10.5], ["Greece", 10.4], ["Portugal", 10.3], ["United Arab Emirates", 9.4], ["Switzerland", 8.8], ["Norway", 5.5], ["New Zealand", 5.2], ["Ireland", 5.1], ["Jamaica", 2.8]];
+const SB_URL="https://udccvyueyvidbztlsalv.supabase.co",SB_KEY="sb_publishable_QQrsfyYXmTgN9nOyXRoKOA_z3MK5RfF"; /* paste your Supabase Project URL and anon public key between the quotes (see schema.sql) */
+const sbh={apikey:SB_KEY,Authorization:"Bearer "+SB_KEY,"Content-Type":"application/json"};
+const T={
+  emoji:{ico:"🎬",name:CFG.emojiName,how:CFG.emojiHow,ex:CFG.emojiEx},
+  country:{ico:CFG.countryIco,name:CFG.countryName,how:CFG.countryHow,ex:CFG.countryEx},
+  hl:{ico:"⚖️",name:"Higher or Lower",how:CFG.hlHow,ex:CFG.hlEx}
+};
+const SOLVE_N=3,TRIES=5;
+const $=id=>document.getElementById(id);
+const norm=s=>String(s).toLowerCase().replace(/[^a-z0-9]/g,"");
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const lsGet=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}};
+const lsSet=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const UID=(()=>{let u=lsGet("dg_uid","");if(!u){try{u=crypto.randomUUID();lsSet("dg_uid",u)}catch(e){u=null}}return u})();
+const BAD=/\b(porn|porno|xxx|nude|nudes|sex|sexy|fuck|fucking|shit|bitch|cunt|dick|pussy|rape|nigger|nigga|faggot|retard)\b/i;
+let MOVIES=[],COUNTRIES=[],_c=null,cq,gt=[],cmsg="",mtype=null;
+
+/* progress: create 1 question, then solve 3, then create again */
+const cnt=()=>{if(_c===null){try{const v=localStorage.getItem("dgc_cnt");_c=v===null?SOLVE_N:+v}catch(e){_c=SOLVE_N}}return _c};
+const setCnt=n=>{_c=n;try{localStorage.setItem("dgc_cnt",n)}catch(e){}};
+const mustMake=()=>cnt()>=SOLVE_N;
+const markSeen=id=>{const s=lsGet("dgc_done",[]);s.push(id);lsSet("dgc_done",s)};
+const same=(g,answers)=>{const v=norm(g);return !!v&&answers.some(a=>{const n=norm(a);return n===v||n.replace(/^the/,"")===v.replace(/^the/,"")})};
+const mask=(a,r)=>{let n=0;return a.split("").map(c=>c===" "?"\u00a0\u00a0":(/[a-z0-9]/i.test(c)?(n++<r?c:"_"):c)).join(" ")};
+
+function steps(){const mk=mustMake(),c=cnt();
+  return '<div class="steps">'+["✏️ Create",1,2,3].map((s,i)=>{const done=mk?false:i<=c,act=mk?i===0:i===c+1;return `<span class="${done?"done":act?"act":""}">${s}</span>`}).join("")+"</div>"}
+
+function starters(skip){
+  const out=[];
+  MOVIES.forEach((m,i)=>out.push({id:"sm"+i,qtype:"emoji",question:m.e,answers:m.a,hint:"",starter:1}));
+  COUNTRIES.forEach((c,i)=>out.push({id:"sc"+i,qtype:"country",question:"",answers:c.a,payload:{clues:c.c},starter:1}));
+  for(let k=0;k<12;k++){const i=Math.floor(Math.random()*POP.length),j=Math.floor(Math.random()*POP.length);
+    if(i===j||POP[i][1]===POP[j][1])continue;
+    out.push({id:"sh"+i+"_"+j,qtype:"hl",question:CFG.hlStarterQ,payload:{a:POP[i],b:POP[j]},starter:1})}
+  return out.filter(x=>!skip.includes(x.id));
+}
+async function loadCommunity(){
+  const skip=lsGet("dgc_done",[]).concat(lsGet("dgc_mine",[]));
+  let rows=[];
+  try{const r=await fetch(SB_URL+"/rest/v1/puzzles?select=id,qtype,question,hint,answer,payload&status=eq.approved&order=created_at.desc&limit=200",{headers:sbh});
+    const j=await r.json();
+    if(Array.isArray(j))rows=j.filter(x=>!skip.includes(x.id)).map(x=>({...x,answers:String(x.answer||"").split(",").map(s=>s.trim()).filter(Boolean)}))}catch(e){}
+  /* until the site has enough player questions, add built-in example questions so the loop never gets stuck */
+  const pool=rows.length>=5?rows:rows.concat(starters(skip));
+  const by={};pool.forEach(x=>(by[x.qtype]=by[x.qtype]||[]).push(x));
+  const ks=Object.keys(by);
+  if(!ks.length)cq=null;else{const arr=by[ks[Math.floor(Math.random()*ks.length)]];cq=arr[Math.floor(Math.random()*arr.length)]}
+  gt=[];
+}
+function finishOne(note){
+  markSeen(cq.id);setCnt(cnt()+1);cq=undefined;gt=[];cmsg=note||"";
+  if(mustMake()){cmsg+=" That was your third question. Now create one for other players!";mtype=null}
+  draw();
+}
+function countdown(){
+  let n=5;
+  const go=()=>{$("panel").innerHTML=steps()+'<div class="result"><h2>🎉 Your question is live for players worldwide!</h2><p>Questions from other players start in</p><p style="font-size:56px;font-weight:800;margin:0">'+n+"</p></div>";
+    if(n===0){cmsg="Solve "+SOLVE_N+" questions made by other players.";draw()}else{n--;setTimeout(go,1000)}};
+  go();
+}
+
+function draw(){
+  const p=$("panel");
+  if(!SB_URL){p.innerHTML="<p>Almost ready. Add your Supabase keys in index.html to switch the community on.</p>";return}
+  if(mustMake())return viewMake(p);
+  if(cq===undefined){p.innerHTML=steps()+"<p>Loading a question from another player…</p>";loadCommunity().then(draw).catch(()=>{cq=null;draw()});return}
+  if(cq===null){p.innerHTML=steps()+`<p class="msg">${cmsg}</p><p>No new questions right now.</p><button class="btn" id="rt">Try again</button> <button class="btn alt" id="mkb">Create a question instead</button>`;
+    $("rt").onclick=()=>{cq=undefined;cmsg="";draw()};$("mkb").onclick=()=>{setCnt(SOLVE_N);mtype=null;cmsg="";draw()};return}
+  viewSolve(p);
+}
+
+/* ---------- CREATE ---------- */
+function viewMake(p){
+  if(!mtype){
+    p.innerHTML=steps()+`<p class="msg">${cmsg}</p>
+    <div class="clue"><b>How it works:</b> 1) Create one question. 2) Solve ${SOLVE_N} questions made by players worldwide. 3) Repeat. Your question goes live for other players straight away.</div>
+    <h2>Create a question: pick a type</h2><div class="types">${Object.keys(T).map(k=>`<button class="type" data-t="${k}"><span class="ico">${T[k].ico}</span><b>${esc(T[k].name)}</b><small>${esc(T[k].how)}</small><em>${esc(T[k].ex)}</em></button>`).join("")}</div>`;
+    p.querySelectorAll(".type").forEach(b=>b.onclick=()=>{mtype=b.dataset.t;cmsg="";viewMake(p)});return;
+  }
+  const t=T[mtype];let f="";
+  if(mtype==="emoji")f=`<input id="f_q" maxlength="30" placeholder="Emojis only, e.g. ${esc(CFG.emojiPh)}" aria-label="Emojis">
+    <input id="f_a" maxlength="80" placeholder="Answer: ${esc(CFG.emojiAns)}" aria-label="Answer">
+    <input id="f_h" maxlength="80" placeholder="Hint for players (optional)" aria-label="Hint">`;
+  else if(mtype==="country")f=`<input id="f_a" maxlength="60" placeholder="Answer: ${esc(CFG.countryAns)}" aria-label="Answer">
+    ${[1,2,3,4].map(i=>`<input id="f_c${i}" maxlength="100" placeholder="Clue ${i}${i===1?" (hard)":i===4?" (easy)":""}" aria-label="Clue ${i}">`).join("")}`;
+  else f=`<input id="f_q" maxlength="80" placeholder="Question, e.g. ${esc(CFG.hlPh)}" aria-label="Question">
+    <div class="row"><input id="f_n1" maxlength="30" placeholder="Item A" aria-label="Item A"><input id="f_v1" type="number" step="any" placeholder="Number" aria-label="Number for A"></div>
+    <div class="row"><input id="f_n2" maxlength="30" placeholder="Item B" aria-label="Item B"><input id="f_v2" type="number" step="any" placeholder="Number" aria-label="Number for B"></div>`;
+  p.innerHTML=steps()+`<p class="msg">${cmsg}</p><p style="margin:0"><span class="badge">${t.ico} ${esc(t.name)}</span> <a href="#" id="bk">change type</a></p>
+    <p style="margin:8px 0">${esc(t.how)} <span style="opacity:.7">Players get ${TRIES} tries with hints.</span></p>
+    <form id="mk" style="flex-direction:column">${f}<button class="btn alt">Upload question</button></form>
+    <p class="wrong" id="err"></p>
+    <p style="font-size:13px;opacity:.7">Tip: add other accepted answers with commas. Rules: no links, no adult content, no hate, no personal information.</p>`;
+  $("bk").onclick=e=>{e.preventDefault();mtype=null;cmsg="";viewMake(p)};
+  $("mk").onsubmit=submit;
+}
+async function submit(e){
+  e.preventDefault();
+  const g=id=>$(id)?$(id).value.trim():"",err=m=>{$("err").textContent=m};
+  const row={id:crypto.randomUUID(),uid:UID,qtype:mtype,question:"",hint:null,answer:"",payload:null};
+  if(mtype==="emoji"){row.question=g("f_q");row.answer=g("f_a");row.hint=g("f_h")||null;
+    if([...row.question].length<2||/[A-Za-z0-9]/.test(row.question))return err("Use only emojis in the first box (at least 2).");
+    if(!norm(row.answer))return err("Write the answer.");}
+  else if(mtype==="country"){row.answer=g("f_a");const c=[1,2,3,4].map(i=>g("f_c"+i));row.question="Which place is this?";row.payload={clues:c};
+    if(!norm(row.answer))return err("Write the answer.");
+    if(c.some(x=>x.length<5))return err("Fill in all 4 clues.");
+    const first=norm(row.answer.split(",")[0]);if(first&&c.some(x=>norm(x).includes(first)))return err("A clue must not contain the answer.");}
+  else{row.question=g("f_q");const n1=g("f_n1"),n2=g("f_n2"),v1=parseFloat(g("f_v1")),v2=parseFloat(g("f_v2"));
+    if(row.question.length<8||!n1||!n2)return err("Fill in the question and both items.");
+    if(!isFinite(v1)||!isFinite(v2)||v1===v2)return err("Write two different numbers.");
+    row.payload={a:[n1,v1],b:[n2,v2]};}
+  if(BAD.test(JSON.stringify(row)))return err("Please keep your question family friendly.");
+  if(/https?:|www\.|\.com|@/i.test(JSON.stringify(row)))return err("Please remove links and emails.");
+  try{
+    const r=await fetch(SB_URL+"/rest/v1/puzzles",{method:"POST",headers:{...sbh,Prefer:"return=minimal"},body:JSON.stringify(row)});
+    if(!r.ok)throw await r.text();
+    const m=lsGet("dgc_mine",[]);m.push(row.id);lsSet("dgc_mine",m);
+    setCnt(0);cq=undefined;gt=[];mtype=null;cmsg="";countdown();
+  }catch(x){err(/blocked|links/.test(String(x))?"Please keep your question family friendly, with no links.":"Upload failed. Please try again.")}
+}
+
+/* ---------- SOLVE ---------- */
+function viewSolve(p){
+  const q=cq,t=T[q.qtype];
+  const top=steps()+`<p class="msg">${cmsg}</p><span class="badge">${t.ico} ${esc(t.name)}</span>
+    <p style="margin:6px 0"><b>Question ${cnt()+1} of ${SOLVE_N}</b> · ${q.starter?"example question":"made by a player somewhere in the world"}</p>`;
+  const links=`<p>${q.qtype==="hl"?"":(TRIES-gt.length)+" tries left · "}<a href="#" id="sk">Skip</a> · <a href="#" id="rp">Report</a></p>`;
+  if(q.qtype==="hl"){
+    const A=q.payload.a,B=q.payload.b;
+    p.innerHTML=top+`<p style="font-size:20px;margin:6px 0"><b>${esc(q.question)}</b></p><div class="pair"><button class="btn" data-p="a">${esc(A[0])}</button><button class="btn" data-p="b">${esc(B[0])}</button></div>${links}`;
+    p.querySelectorAll(".pair .btn").forEach(b=>b.onclick=()=>{const ok=(b.dataset.p==="a")===(A[1]>B[1]);finishOne((ok?"✅ ":"❌ ")+A[0]+" = "+A[1]+" vs "+B[0]+" = "+B[1])});
+  }else{
+    const w=gt.length,ans=q.answers[0];let show="";
+    if(q.qtype==="emoji"){show=`<div class="big">${esc(q.question)}</div>`;
+      if(w>=1)show+=`<p class="mask">${mask(ans,w-1)}</p>`;
+      if(w>=2&&q.hint)show+=`<div class="clue">Hint: ${esc(q.hint)}</div>`}
+    else{const cl=q.payload.clues;show=cl.slice(0,Math.min(w+1,cl.length)).map(x=>`<div class="clue">${esc(x)}</div>`).join("");
+      if(w>=3)show+=`<p class="mask">${mask(ans,w-3)}</p>`}
+    p.innerHTML=top+show+`<form id="cf"><input id="cg" autocomplete="off" placeholder="Your answer" aria-label="Your answer"><button class="btn">Guess</button></form>
+      ${w?`<p class="wrong">Not quite: ${gt.map(esc).join(", ")}</p>`:""}${links}`;
+    $("cf").onsubmit=e=>{e.preventDefault();const v=$("cg").value.trim();if(!v)return;
+      if(same(v,q.answers))finishOne("✅ Correct!");
+      else{gt.push(v);if(gt.length>=TRIES)finishOne("❌ Out of tries. The answer was "+ans+".");else{cmsg="";draw()}}};
+    $("cg").focus();
+  }
+  $("sk").onclick=e=>{e.preventDefault();finishOne("Skipped.")};
+  $("rp").onclick=e=>{e.preventDefault();if(!q.starter)fetch(SB_URL+"/rest/v1/reports",{method:"POST",headers:sbh,body:JSON.stringify({puzzle_id:q.id,uid:UID})}).catch(()=>{});finishOne("Thanks, we will review it.")};
+}
+
+/*INIT*/
+fetch("puzzles.json?d="+Date.now()).then(r=>r.json()).then(p=>{MOVIES=p.movies||[];COUNTRIES=p.countries||[]}).catch(()=>{}).then(draw);
+</script>
+</body>
+</html>
